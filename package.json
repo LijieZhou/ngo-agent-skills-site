@@ -1,0 +1,22 @@
+{
+  "name": "ngo-agent-skills-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Companion showcase site for the ngo-agent-skills library, built from its registry.json.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "sync-data": "cp ../ngo-agent-skills/registry.json ./data/registry.json"
+  },
+  "dependencies": {
+    "next": "16.2.9",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}
